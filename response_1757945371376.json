@@ -1,0 +1,482 @@
+{
+  "vulnerabilities": [
+    {
+      "id": "SNYK-PYTHON-SETUPTOOLS-3180412",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "severity": "medium",
+      "package": "setuptools",
+      "version": "65.5.0",
+      "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "fixed_in": [
+        "65.5.1"
+      ]
+    },
+    {
+      "id": "SNYK-PYTHON-SETUPTOOLS-7448482",
+      "title": "Improper Control of Generation of Code ('Code Injection')",
+      "severity": "high",
+      "package": "setuptools",
+      "version": "65.5.0",
+      "cvss": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:P",
+      "fixed_in": [
+        "70.0.0"
+      ]
+    },
+    {
+      "id": "SNYK-PYTHON-SETUPTOOLS-9964606",
+      "title": "Directory Traversal",
+      "severity": "medium",
+      "package": "setuptools",
+      "version": "65.5.0",
+      "cvss": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:N/E:P",
+      "fixed_in": [
+        "78.1.1"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "name": "anytree",
+      "version": "2.13.0",
+      "upload_time": "2025-04-08T21:06:29.494238Z",
+      "download_url": "https://files.pythonhosted.org/packages/7b/98/f6aa7fe0783e42be3093d8ef1b0ecdc22c34c0d69640dfb37f56925cb141/anytree-2.13.0-py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "Apache-2.0"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": []
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "upload_time": "2022-10-25T02:36:20.889702Z",
+      "download_url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "rejected",
+      "licenses": [
+        "BSD License"
+      ],
+      "license_rejected": false,
+      "maintainability": "inactive",
+      "rejected_by_dependency": false,
+      "dependencies": []
+    },
+    {
+      "name": "dash",
+      "version": "3.2.0",
+      "upload_time": "2025-07-31T19:18:50.679466Z",
+      "download_url": "https://files.pythonhosted.org/packages/d3/36/e0010483ca49b9bf6f389631ccea07b3ff6b678d14d8c7a0a4357860c36a/dash-3.2.0-py3-none-any.whl",
+      "count_vulnerabilities": 3,
+      "status": "rejected",
+      "licenses": [
+        "MIT"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": true,
+      "dependencies": [
+        {
+          "name": "flask",
+          "version": "3.1.2",
+          "upload_time": "2025-08-19T21:03:19.499263Z",
+          "download_url": "https://files.pythonhosted.org/packages/ec/f9/7f9263c5695f4bd0023734af91bedb2ff8209e8de6ead162f35d8dc762fd/flask-3.1.2-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD-3-Clause"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "blinker",
+              "version": "1.9.0",
+              "upload_time": "2024-11-08T17:25:46.184412Z",
+              "download_url": "https://files.pythonhosted.org/packages/10/cb/f2ad4230dc2eb1a74edf38f1a38b9b52277f75bef262d8908e60d957e13c/blinker-1.9.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "click",
+              "version": "8.2.1",
+              "upload_time": "2025-05-20T23:19:47.796919Z",
+              "download_url": "https://files.pythonhosted.org/packages/85/32/10bb5764d90a8eee674e9dc6f4db6a0ab47c8c4d0d83c27f7c39ac415a4d/click-8.2.1-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD-3-Clause"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "itsdangerous",
+              "version": "2.2.0",
+              "upload_time": "2024-04-16T21:28:14.499616Z",
+              "download_url": "https://files.pythonhosted.org/packages/04/96/92447566d16df59b2a776c0fb82dbc4d9e07cd95062562af01e408583fc4/itsdangerous-2.2.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "jinja2",
+              "version": "3.1.6",
+              "upload_time": "2025-03-05T20:05:00.369721Z",
+              "download_url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": [
+                {
+                  "name": "markupsafe",
+                  "version": "3.0.2",
+                  "upload_time": "2024-10-18T15:20:51.440812Z",
+                  "download_url": "https://files.pythonhosted.org/packages/04/90/d08277ce111dd22f77149fd1a5d4653eeb3b3eaacbdfcbae5afb2600eebd/MarkupSafe-3.0.2-cp310-cp310-macosx_10_9_universal2.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD License"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                }
+              ]
+            },
+            {
+              "name": "markupsafe",
+              "version": "3.0.2",
+              "upload_time": "2024-10-18T15:20:51.440812Z",
+              "download_url": "https://files.pythonhosted.org/packages/04/90/d08277ce111dd22f77149fd1a5d4653eeb3b3eaacbdfcbae5afb2600eebd/MarkupSafe-3.0.2-cp310-cp310-macosx_10_9_universal2.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "werkzeug",
+              "version": "3.1.3",
+              "upload_time": "2024-11-08T15:52:16.132714Z",
+              "download_url": "https://files.pythonhosted.org/packages/52/24/ab44c871b0f07f491e5d2ad12c9bd7358e527510618cb1b803a88e986db1/werkzeug-3.1.3-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": [
+                {
+                  "name": "markupsafe",
+                  "version": "3.0.2",
+                  "upload_time": "2024-10-18T15:20:51.440812Z",
+                  "download_url": "https://files.pythonhosted.org/packages/04/90/d08277ce111dd22f77149fd1a5d4653eeb3b3eaacbdfcbae5afb2600eebd/MarkupSafe-3.0.2-cp310-cp310-macosx_10_9_universal2.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD License"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "importlib-metadata",
+          "version": "8.7.0",
+          "upload_time": "2025-04-27T15:29:00.214339Z",
+          "download_url": "https://files.pythonhosted.org/packages/20/b0/36bd937216ec521246249be3bf9855081de4c5e06a0c9b4219dbeda50373/importlib_metadata-8.7.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "Apache Software License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "zipp",
+              "version": "3.23.0",
+              "upload_time": "2025-06-08T17:06:38.034154Z",
+              "download_url": "https://files.pythonhosted.org/packages/2e/54/647ade08bf0db230bfea292f893923872fd20be6ac6f53b2b936ba839d75/zipp-3.23.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "nest-asyncio",
+          "version": "1.6.0",
+          "upload_time": "2024-01-21T14:25:17.223200Z",
+          "download_url": "https://files.pythonhosted.org/packages/a0/c4/c2971a3ba4c6103a3d10c4b0f24f461ddc027f0f09763220cf35ca1401b3/nest_asyncio-1.6.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "plotly",
+          "version": "6.3.0",
+          "upload_time": "2025-08-12T20:22:09.205264Z",
+          "download_url": "https://files.pythonhosted.org/packages/95/a9/12e2dc726ba1ba775a2c6922d5d5b4488ad60bdab0888c337c194c8e6de8/plotly-6.3.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "narwhals",
+              "version": "2.5.0",
+              "upload_time": "2025-09-12T10:04:22.524701Z",
+              "download_url": "https://files.pythonhosted.org/packages/f8/5a/22741c5c0e5f6e8050242bfc2052ba68bc94b1735ed5bca35404d136d6ec/narwhals-2.5.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "packaging",
+              "version": "25.0",
+              "upload_time": "2025-04-19T11:48:57.875608Z",
+              "download_url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "Apache Software License, BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "requests",
+          "version": "2.32.5",
+          "upload_time": "2025-08-18T20:46:00.542304Z",
+          "download_url": "https://files.pythonhosted.org/packages/1e/db/4254e3eabe8020b458f1a747140d32277ec7a271daf1d235b70dc0b4e6e3/requests-2.32.5-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "certifi",
+              "version": "2025.8.3",
+              "upload_time": "2025-08-03T03:07:45.777225Z",
+              "download_url": "https://files.pythonhosted.org/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MPL-2.0"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "charset-normalizer",
+              "version": "3.4.3",
+              "upload_time": "2025-08-09T07:55:36.452621Z",
+              "download_url": "https://files.pythonhosted.org/packages/d6/98/f3b8013223728a99b908c9344da3aa04ee6e3fa235f19409033eda92fb78/charset_normalizer-3.4.3-cp310-cp310-macosx_10_9_universal2.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "idna",
+              "version": "3.10",
+              "upload_time": "2024-09-15T18:07:37.964349Z",
+              "download_url": "https://files.pythonhosted.org/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "urllib3",
+              "version": "2.5.0",
+              "upload_time": "2025-06-18T14:07:40.390656Z",
+              "download_url": "https://files.pythonhosted.org/packages/a7/c2/fe1e52489ae3122415c51f387e221dd0773709bad6c6cdaa599e8a2c5185/urllib3-2.5.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "retrying",
+          "version": "1.4.2",
+          "upload_time": "2025-08-03T03:35:23.829851Z",
+          "download_url": "https://files.pythonhosted.org/packages/67/f3/6cd296376653270ac1b423bb30bd70942d9916b6978c6f40472d6ac038e7/retrying-1.4.2-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "Apache-2.0"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "setuptools",
+          "version": "65.5.0",
+          "upload_time": "2022-10-14T12:35:21.095451Z",
+          "download_url": "https://files.pythonhosted.org/packages/41/82/7f54bbfe5c247a8c9f78d8d1d7c051847bcb78843c397b866dba335c1e88/setuptools-65.5.0-py3-none-any.whl",
+          "count_vulnerabilities": 3,
+          "status": "rejected",
+          "licenses": [
+            "MIT License"
+          ],
+          "license_rejected": false,
+          "maintainability": "inactive",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.15.0",
+          "upload_time": "2025-08-25T13:49:24.860024Z",
+          "download_url": "https://files.pythonhosted.org/packages/18/67/36e9267722cc04a6b9f15c7f3441c2363321a3ea07da7ae0c0707beb2a9c/typing_extensions-4.15.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "PSF-2.0"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "werkzeug",
+          "version": "3.1.3",
+          "upload_time": "2024-11-08T15:52:16.132714Z",
+          "download_url": "https://files.pythonhosted.org/packages/52/24/ab44c871b0f07f491e5d2ad12c9bd7358e527510618cb1b803a88e986db1/werkzeug-3.1.3-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "markupsafe",
+              "version": "3.0.2",
+              "upload_time": "2024-10-18T15:20:51.440812Z",
+              "download_url": "https://files.pythonhosted.org/packages/04/90/d08277ce111dd22f77149fd1a5d4653eeb3b3eaacbdfcbae5afb2600eebd/MarkupSafe-3.0.2-cp310-cp310-macosx_10_9_universal2.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.59.2",
+      "upload_time": "2025-08-27T16:38:30.021091Z",
+      "download_url": "https://files.pythonhosted.org/packages/cc/a6/e72083ec030232f2aac372857d8f97240cf0c2886bac65fef5287b735633/fonttools-4.59.2-cp310-cp310-macosx_10_9_universal2.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "MIT"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": []
+    }
+  ]
+}

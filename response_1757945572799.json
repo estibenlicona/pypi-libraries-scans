@@ -1,0 +1,826 @@
+{
+  "vulnerabilities": [
+    {
+      "id": "snyk:lic:pip:fpdf2:LGPL-3.0",
+      "title": "LGPL-3.0 license",
+      "severity": "medium",
+      "package": null,
+      "version": "2.8.4",
+      "cvss": "N/A",
+      "fixed_in": "N/A"
+    }
+  ],
+  "packages": [
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "upload_time": "2024-06-28T14:03:41.161372Z",
+      "download_url": "https://files.pythonhosted.org/packages/c0/da/977ded879c29cbd04de313843e76868e6e13408a94ed6b987245dc7c8506/openpyxl-3.1.5-py2.py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "MIT"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": [
+        {
+          "name": "et-xmlfile",
+          "version": "2.0.0",
+          "upload_time": "2024-10-25T17:25:39.051783Z",
+          "download_url": "https://files.pythonhosted.org/packages/c1/8b/5fe2cc11fee489817272089c4203e679c63b570a5aaeb18d852ae3cbba6a/et_xmlfile-2.0.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "name": "networkx",
+      "version": "3.5",
+      "upload_time": "2025-05-29T11:35:04.961122Z",
+      "download_url": "https://files.pythonhosted.org/packages/eb/8d/776adee7bbf76365fdd7f2552710282c79a4ead5d2a46408c9043a2b70ba/networkx-3.5-py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "BSD License"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": []
+    },
+    {
+      "name": "numba",
+      "version": "0.61.2",
+      "upload_time": "2025-04-09T02:57:34.143392Z",
+      "download_url": "https://files.pythonhosted.org/packages/eb/ca/f470be59552ccbf9531d2d383b67ae0b9b524d435fb4a0d229fef135116e/numba-0.61.2-cp310-cp310-macosx_10_14_x86_64.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "BSD"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": [
+        {
+          "name": "llvmlite",
+          "version": "0.44.0",
+          "upload_time": "2025-01-20T11:12:18.634402Z",
+          "download_url": "https://files.pythonhosted.org/packages/41/75/d4863ddfd8ab5f6e70f4504cf8cc37f4e986ec6910f4ef8502bb7d3c1c71/llvmlite-0.44.0-cp310-cp310-macosx_10_14_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "numpy",
+          "version": "2.2.6",
+          "upload_time": "2025-05-17T21:27:58.555672Z",
+          "download_url": "https://files.pythonhosted.org/packages/9a/3e/ed6db5be21ce87955c0cbd3009f2803f59fa08df21b5df06862e2d8e2bdd/numpy-2.2.6-cp310-cp310-macosx_10_9_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        }
+      ]
+    },
+    {
+      "name": "pyarrow",
+      "version": "21.0.0",
+      "upload_time": "2025-07-18T00:54:34.755518Z",
+      "download_url": "https://files.pythonhosted.org/packages/17/d9/110de31880016e2afc52d8580b397dbe47615defbf09ca8cf55f56c62165/pyarrow-21.0.0-cp310-cp310-macosx_12_0_arm64.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "Apache Software License"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": []
+    },
+    {
+      "name": "binning",
+      "version": "0.1.1",
+      "upload_time": "2022-05-22T05:40:46.442295Z",
+      "download_url": "https://files.pythonhosted.org/packages/26/44/9ab29777f2b6692d66cfbfe1a3086b0ebeb2a424048453fbcb8040944e65/binning-0.1.1-py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "rejected",
+      "licenses": [
+        "Apache Software License"
+      ],
+      "license_rejected": false,
+      "maintainability": "inactive",
+      "rejected_by_dependency": true,
+      "dependencies": [
+        {
+          "name": "concurrent-log",
+          "version": "1.0.1",
+          "upload_time": null,
+          "download_url": null,
+          "count_vulnerabilities": 0,
+          "status": "rejected",
+          "licenses": [
+            "MIT License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "portalocker",
+              "version": "3.2.0",
+              "upload_time": "2025-06-14T13:20:38.083996Z",
+              "download_url": "https://files.pythonhosted.org/packages/4b/a6/38c8e2f318bf67d338f4d629e93b0b4b9af331f455f0390ea8ce4a099b26/portalocker-3.2.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD-3-Clause"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "joblib",
+          "version": "1.5.2",
+          "upload_time": "2025-08-27T12:15:45.188972Z",
+          "download_url": "https://files.pythonhosted.org/packages/1e/e8/685f47e0d754320684db4425a0967f7d3fa70126bffd76110b7009a0090f/joblib-1.5.2-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD 3-Clause"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "numpy",
+          "version": "2.2.6",
+          "upload_time": "2025-05-17T21:27:58.555672Z",
+          "download_url": "https://files.pythonhosted.org/packages/9a/3e/ed6db5be21ce87955c0cbd3009f2803f59fa08df21b5df06862e2d8e2bdd/numpy-2.2.6-cp310-cp310-macosx_10_9_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "pandas",
+          "version": "2.3.2",
+          "upload_time": "2025-08-21T10:26:36.236532Z",
+          "download_url": "https://files.pythonhosted.org/packages/2e/16/a8eeb70aad84ccbf14076793f90e0031eded63c1899aeae9fdfbf37881f4/pandas-2.3.2-cp310-cp310-macosx_10_9_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "numpy",
+              "version": "2.2.6",
+              "upload_time": "2025-05-17T21:27:58.555672Z",
+              "download_url": "https://files.pythonhosted.org/packages/9a/3e/ed6db5be21ce87955c0cbd3009f2803f59fa08df21b5df06862e2d8e2bdd/numpy-2.2.6-cp310-cp310-macosx_10_9_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "python-dateutil",
+              "version": "2.9.0.post0",
+              "upload_time": "2024-03-01T18:36:18.570437Z",
+              "download_url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "Dual License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": [
+                {
+                  "name": "six",
+                  "version": "1.17.0",
+                  "upload_time": "2024-12-04T17:35:26.475808Z",
+                  "download_url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "MIT"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                }
+              ]
+            },
+            {
+              "name": "pytz",
+              "version": "2025.2",
+              "upload_time": "2025-03-25T02:24:58.468169Z",
+              "download_url": "https://files.pythonhosted.org/packages/81/c4/34e93fe5f5429d7570ec1fa436f1986fb1f00c3e0f43a589fe2bbcd22c3f/pytz-2025.2-py2.py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "tzdata",
+              "version": "2025.2",
+              "upload_time": "2025-03-23T13:54:41.845043Z",
+              "download_url": "https://files.pythonhosted.org/packages/5c/23/c7abc0ca0a1526a0774eca151daeb8de62ec457e77262b66b359c3c7679e/tzdata-2025.2-py2.py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "Apache-2.0"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "geopandas",
+      "version": "1.1.1",
+      "upload_time": "2025-06-26T21:04:55.139309Z",
+      "download_url": "https://files.pythonhosted.org/packages/0b/70/d5cd0696eff08e62fdbdebe5b46527facb4e7220eabe0ac6225efab50168/geopandas-1.1.1-py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "BSD 3-Clause"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": [
+        {
+          "name": "numpy",
+          "version": "2.3.3",
+          "upload_time": "2025-09-09T15:56:02.094369Z",
+          "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "packaging",
+          "version": "25.0",
+          "upload_time": "2025-04-19T11:48:57.875608Z",
+          "download_url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "Apache Software License, BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "pandas",
+          "version": "2.3.2",
+          "upload_time": "2025-08-21T10:26:36.236532Z",
+          "download_url": "https://files.pythonhosted.org/packages/2e/16/a8eeb70aad84ccbf14076793f90e0031eded63c1899aeae9fdfbf37881f4/pandas-2.3.2-cp310-cp310-macosx_10_9_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "numpy",
+              "version": "2.3.3",
+              "upload_time": "2025-09-09T15:56:02.094369Z",
+              "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "python-dateutil",
+              "version": "2.9.0.post0",
+              "upload_time": "2024-03-01T18:36:18.570437Z",
+              "download_url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "Dual License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": [
+                {
+                  "name": "six",
+                  "version": "1.17.0",
+                  "upload_time": "2024-12-04T17:35:26.475808Z",
+                  "download_url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "MIT"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                }
+              ]
+            },
+            {
+              "name": "pytz",
+              "version": "2025.2",
+              "upload_time": "2025-03-25T02:24:58.468169Z",
+              "download_url": "https://files.pythonhosted.org/packages/81/c4/34e93fe5f5429d7570ec1fa436f1986fb1f00c3e0f43a589fe2bbcd22c3f/pytz-2025.2-py2.py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MIT"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "tzdata",
+              "version": "2025.2",
+              "upload_time": "2025-03-23T13:54:41.845043Z",
+              "download_url": "https://files.pythonhosted.org/packages/5c/23/c7abc0ca0a1526a0774eca151daeb8de62ec457e77262b66b359c3c7679e/tzdata-2025.2-py2.py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "Apache-2.0"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "pyogrio",
+          "version": "0.11.1",
+          "upload_time": "2025-08-02T20:18:02.931907Z",
+          "download_url": "https://files.pythonhosted.org/packages/62/37/c4d114514dd5508356f67601320cdcb8743800a8bdd1f3fe6bfa4021a2f0/pyogrio-0.11.1-cp310-cp310-macosx_12_0_arm64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "certifi",
+              "version": "2025.8.3",
+              "upload_time": "2025-08-03T03:07:45.777225Z",
+              "download_url": "https://files.pythonhosted.org/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MPL-2.0"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "numpy",
+              "version": "2.3.3",
+              "upload_time": "2025-09-09T15:56:02.094369Z",
+              "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "packaging",
+              "version": "25.0",
+              "upload_time": "2025-04-19T11:48:57.875608Z",
+              "download_url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "Apache Software License, BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "pyproj",
+          "version": "3.7.2",
+          "upload_time": "2025-08-14T12:03:51.474552Z",
+          "download_url": "https://files.pythonhosted.org/packages/a6/bd/f205552cd1713b08f93b09e39a3ec99edef0b3ebbbca67b486fdf1abe2de/pyproj-3.7.2-cp311-cp311-macosx_13_0_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "certifi",
+              "version": "2025.8.3",
+              "upload_time": "2025-08-03T03:07:45.777225Z",
+              "download_url": "https://files.pythonhosted.org/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "MPL-2.0"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        },
+        {
+          "name": "shapely",
+          "version": "2.1.1",
+          "upload_time": "2025-05-19T11:03:43.547225Z",
+          "download_url": "https://files.pythonhosted.org/packages/82/fa/f18025c95b86116dd8f1ec58cab078bd59ab51456b448136ca27463be533/shapely-2.1.1-cp310-cp310-macosx_10_9_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "BSD 3-Clause"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "numpy",
+              "version": "2.3.3",
+              "upload_time": "2025-09-09T15:56:02.094369Z",
+              "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "imblearn",
+      "version": "0.0",
+      "upload_time": "2017-01-19T11:52:37.416042Z",
+      "download_url": "https://files.pythonhosted.org/packages/81/a7/4179e6ebfd654bd0eac0b9c06125b8b4c96a9d0a8ff9e9507eb2a26d2d7e/imblearn-0.0-py2.py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "rejected",
+      "licenses": [],
+      "license_rejected": false,
+      "maintainability": "inactive",
+      "rejected_by_dependency": false,
+      "dependencies": [
+        {
+          "name": "imbalanced-learn",
+          "version": "0.14.0",
+          "upload_time": "2025-08-14T14:15:30.174307Z",
+          "download_url": "https://files.pythonhosted.org/packages/65/60/103dc71019ec2fa987f42f9dbe88641a74edc57f8499fac8896955b66065/imbalanced_learn-0.14.0-py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT License"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": [
+            {
+              "name": "joblib",
+              "version": "1.5.2",
+              "upload_time": "2025-08-27T12:15:45.188972Z",
+              "download_url": "https://files.pythonhosted.org/packages/1e/e8/685f47e0d754320684db4425a0967f7d3fa70126bffd76110b7009a0090f/joblib-1.5.2-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD 3-Clause"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "numpy",
+              "version": "2.3.3",
+              "upload_time": "2025-09-09T15:56:02.094369Z",
+              "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            },
+            {
+              "name": "scikit-learn",
+              "version": "1.7.2",
+              "upload_time": "2025-09-09T08:20:19.328708Z",
+              "download_url": "https://files.pythonhosted.org/packages/ba/3e/daed796fd69cce768b8788401cc464ea90b306fb196ae1ffed0b98182859/scikit_learn-1.7.2-cp310-cp310-macosx_10_9_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD-3-Clause"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": [
+                {
+                  "name": "joblib",
+                  "version": "1.5.2",
+                  "upload_time": "2025-08-27T12:15:45.188972Z",
+                  "download_url": "https://files.pythonhosted.org/packages/1e/e8/685f47e0d754320684db4425a0967f7d3fa70126bffd76110b7009a0090f/joblib-1.5.2-py3-none-any.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD 3-Clause"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                },
+                {
+                  "name": "numpy",
+                  "version": "2.3.3",
+                  "upload_time": "2025-09-09T15:56:02.094369Z",
+                  "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD License"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                },
+                {
+                  "name": "scipy",
+                  "version": "1.16.2",
+                  "upload_time": "2025-09-11T17:39:20.500754Z",
+                  "download_url": "https://files.pythonhosted.org/packages/0b/ef/37ed4b213d64b48422df92560af7300e10fe30b5d665dd79932baebee0c6/scipy-1.16.2-cp311-cp311-macosx_10_14_x86_64.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD License"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": [
+                    {
+                      "name": "numpy",
+                      "version": "2.3.3",
+                      "upload_time": "2025-09-09T15:56:02.094369Z",
+                      "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+                      "count_vulnerabilities": 0,
+                      "status": "approved",
+                      "licenses": [
+                        "BSD License"
+                      ],
+                      "license_rejected": false,
+                      "maintainability": "active",
+                      "rejected_by_dependency": false,
+                      "dependencies": []
+                    }
+                  ]
+                },
+                {
+                  "name": "threadpoolctl",
+                  "version": "3.6.0",
+                  "upload_time": "2025-03-13T13:49:21.846456Z",
+                  "download_url": "https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD-3-Clause"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                }
+              ]
+            },
+            {
+              "name": "scipy",
+              "version": "1.16.2",
+              "upload_time": "2025-09-11T17:39:20.500754Z",
+              "download_url": "https://files.pythonhosted.org/packages/0b/ef/37ed4b213d64b48422df92560af7300e10fe30b5d665dd79932baebee0c6/scipy-1.16.2-cp311-cp311-macosx_10_14_x86_64.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD License"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": [
+                {
+                  "name": "numpy",
+                  "version": "2.3.3",
+                  "upload_time": "2025-09-09T15:56:02.094369Z",
+                  "download_url": "https://files.pythonhosted.org/packages/7a/45/e80d203ef6b267aa29b22714fb558930b27960a0c5ce3c19c999232bb3eb/numpy-2.3.3-cp311-cp311-macosx_10_9_x86_64.whl",
+                  "count_vulnerabilities": 0,
+                  "status": "approved",
+                  "licenses": [
+                    "BSD License"
+                  ],
+                  "license_rejected": false,
+                  "maintainability": "active",
+                  "rejected_by_dependency": false,
+                  "dependencies": []
+                }
+              ]
+            },
+            {
+              "name": "threadpoolctl",
+              "version": "3.6.0",
+              "upload_time": "2025-03-13T13:49:21.846456Z",
+              "download_url": "https://files.pythonhosted.org/packages/32/d5/f9a850d79b0851d1d4ef6456097579a9005b31fea68726a4ae5f2d82ddd9/threadpoolctl-3.6.0-py3-none-any.whl",
+              "count_vulnerabilities": 0,
+              "status": "approved",
+              "licenses": [
+                "BSD-3-Clause"
+              ],
+              "license_rejected": false,
+              "maintainability": "active",
+              "rejected_by_dependency": false,
+              "dependencies": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "immutabledict",
+      "version": "4.2.1",
+      "upload_time": "2024-11-17T13:25:19.520447Z",
+      "download_url": "https://files.pythonhosted.org/packages/59/56/25ca7b848164b7d93dbd5fc97dd7751700c93e324fe854afbeb562ee2f98/immutabledict-4.2.1-py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "approved",
+      "licenses": [
+        "MIT"
+      ],
+      "license_rejected": false,
+      "maintainability": "active",
+      "rejected_by_dependency": false,
+      "dependencies": []
+    },
+    {
+      "name": "fpdf2",
+      "version": "2.8.4",
+      "upload_time": "2025-08-11T10:47:19.484208Z",
+      "download_url": "https://files.pythonhosted.org/packages/bf/e3/b1f6a8e864394d26ee25e90405670ba4d2cc89a7ca27b4f1d8bfe4001e45/fpdf2-2.8.4-py2.py3-none-any.whl",
+      "count_vulnerabilities": 0,
+      "status": "rejected",
+      "licenses": [
+        "LGPL-3.0"
+      ],
+      "license_rejected": true,
+      "maintainability": "active",
+      "rejected_by_dependency": true,
+      "dependencies": [
+        {
+          "name": "defusedxml",
+          "version": "0.7.1",
+          "upload_time": "2021-03-08T10:59:24.450195Z",
+          "download_url": "https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl",
+          "count_vulnerabilities": 0,
+          "status": "rejected",
+          "licenses": [
+            "PSFL"
+          ],
+          "license_rejected": false,
+          "maintainability": "inactive",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "fonttools",
+          "version": "4.59.2",
+          "upload_time": "2025-08-27T16:38:30.021091Z",
+          "download_url": "https://files.pythonhosted.org/packages/cc/a6/e72083ec030232f2aac372857d8f97240cf0c2886bac65fef5287b735633/fonttools-4.59.2-cp310-cp310-macosx_10_9_universal2.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        },
+        {
+          "name": "pillow",
+          "version": "11.3.0",
+          "upload_time": "2025-07-01T09:13:39.342120Z",
+          "download_url": "https://files.pythonhosted.org/packages/4c/5d/45a3553a253ac8763f3561371432a90bdbe6000fbdcf1397ffe502aa206c/pillow-11.3.0-cp310-cp310-macosx_10_10_x86_64.whl",
+          "count_vulnerabilities": 0,
+          "status": "approved",
+          "licenses": [
+            "MIT-CMU"
+          ],
+          "license_rejected": false,
+          "maintainability": "active",
+          "rejected_by_dependency": false,
+          "dependencies": []
+        }
+      ]
+    }
+  ]
+}
